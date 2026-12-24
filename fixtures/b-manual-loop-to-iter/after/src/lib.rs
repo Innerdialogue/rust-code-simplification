@@ -22,7 +22,5 @@ pub fn sum_valid_readings(readings: &[Reading]) -> i64 {
 }
 
 pub fn has_alert(readings: &[Reading], threshold: i32) -> bool {
-    readings
-        .iter()
-        .any(|r| r.valid && r.value > threshold)
+    readings.iter().any(|r| r.valid && r.value > threshold)
 }

@@ -20,9 +20,15 @@ fn rejects_missing_and_empty_inputs() {
 
 #[test]
 fn rejects_malformed_host_and_port() {
-    assert_eq!(parse_endpoint(Some("localhost")), Err(ParseError::MissingColon));
+    assert_eq!(
+        parse_endpoint(Some("localhost")),
+        Err(ParseError::MissingColon)
+    );
     assert_eq!(parse_endpoint(Some(" :8080")), Err(ParseError::EmptyHost));
-    assert_eq!(parse_endpoint(Some("host:abc")), Err(ParseError::InvalidPort));
+    assert_eq!(
+        parse_endpoint(Some("host:abc")),
+        Err(ParseError::InvalidPort)
+    );
     assert_eq!(parse_endpoint(Some("host:0")), Err(ParseError::ZeroPort));
 }
 
