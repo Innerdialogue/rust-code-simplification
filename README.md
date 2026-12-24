@@ -1,5 +1,7 @@
 # rust-code-simplification
 
+[![CI](https://github.com/Innerdialogue/rust-code-simplification/actions/workflows/ci.yml/badge.svg)](https://github.com/Innerdialogue/rust-code-simplification/actions/workflows/ci.yml)
+
 A portable AI agent skill (`SKILL.md`) for making **already-working** Rust code easier to read, understand, and maintain without changing its behaviour. It confirms a green baseline first, then flattens nested control flow, replaces noisy manual loops with readable iterators, and removes redundant clones, allocations, boolean verbosity, and pass-through helpers, one small change at a time, re-running the unmodified existing tests after every edit.
 
 ## When to use this skill
